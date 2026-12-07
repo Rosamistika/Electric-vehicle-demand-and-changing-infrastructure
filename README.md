@@ -1,6 +1,6 @@
 [Open the Power BI report](https://drive.google.com/file/d/1kJ-plTeWdSHDbC-nnt11wF7r_WttYkuu/view?ts=6b0e9cb4)
 
-[Download the dataset here]((https://drive.google.com/file/d/1Zc9pYI8SI9dRvnW-m1BL5rXE0zSiSIyc/view?usp=sharing))
+[Download the dataset here](https://drive.google.com/file/d/1Zc9pYI8SI9dRvnW-m1BL5rXE0zSiSIyc/view?usp=sharing)
 # EV Demand Concentration, Range Profiles & Geographic Disparities (1999–2025)
 
 **Course:** DSA 3050A – Business Intelligence & Data Visualization
